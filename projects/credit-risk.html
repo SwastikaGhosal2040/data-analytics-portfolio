@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Credit risk model | Swastika Ghosal</title>
+<meta name="description" content="A default model that approves, reviews or declines, with written reasons checked by code.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400..800&display=swap">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap"><a class="brand" href="../index.html">Swastika Ghosal</a><nav aria-label="Main"><a href="../index.html#dashboard">Dashboard</a><a href="../index.html#projects">Projects</a><a href="../index.html#method">Method</a><a href="../index.html#about">About</a></nav></div></header>
+<main id="main">
+<section class="hero small"><div class="wrap"><div><p><a class="back" href="../index.html#projects">← All projects</a></p><h1>Credit risk model</h1><p class="lead">Which applicants should be approved, reviewed or declined?</p></div><p class="big"><b>82%</b>of defaults caught</p></div></section>
+<section><div class="wrap detail"><div><h2>What I found</h2><ol class="found"><li><strong>Affordability has a cliff.</strong> Defaults jump from 22% to 69% once a loan passes 30% of income.</li><li><strong>The model works without the lender&#x27;s own grade.</strong> The deployed version scores an AUC of 0.899 without using grade, interest rate or age.</li><li><strong>The cut-off should follow cost.</strong> If a missed default costs five times a rejected good loan, the best cut-off is 0.17, and cost per loan falls 30% against 0.50.</li><li><strong>The three groups separate well.</strong> Approved loans default at 6%, reviewed at 27% and declined at 92%.</li></ol><h2>What I would do</h2><p>Use the model for a first decision, send anything above 30% of income to a person, and keep checking approval rates by age.</p><h2>What the data cannot show</h2><p>Approval rates among good borrowers still differ by up to 5.7 points across age groups. The language model step has been tested with simulated replies only.</p></div>
+<aside><dl><dt>Written for</dt><dd>A credit team automating first decisions</dd><dt>Data</dt><dd>32,409 loans after cleaning, from Kaggle</dd><dt>Tools</dt><dd>scikit-learn, Streamlit</dd></dl><a class="btn primary" href="https://credit-risk-modelling-swastika.streamlit.app">Try the live app</a><a class="btn" href="https://github.com/SwastikaGhosal2040/Credit_Risk_Modelling/blob/main/credit_risk_model.ipynb">Read the notebook</a><a class="btn" href="https://github.com/SwastikaGhosal2040/Credit_Risk_Modelling">Code and data</a></aside></div></section>
+<section class="tint"><div class="wrap"><h2>The evidence</h2><div class="evidence"><div class="chart"><p>Defaults by loan size against income</p><dl><div class="row"><dt>Up to 10%</dt><dd><i style="width:16.2%"></i><b>12%</b></dd></div><div class="row"><dt>20 to 30%</dt><dd><i style="width:29.7%"></i><b>22%</b></dd></div><div class="row hi"><dt>30 to 40%</dt><dd><i style="width:93.2%"></i><b>69%</b></dd></div><div class="row hi"><dt>Above 40%</dt><dd><i style="width:100.0%"></i><b>74%</b></dd></div></dl></div><figure><a href="https://raw.githubusercontent.com/SwastikaGhosal2040/Credit_Risk_Modelling/HEAD/assets/demo.gif"><img src="https://raw.githubusercontent.com/SwastikaGhosal2040/Credit_Risk_Modelling/HEAD/assets/demo.gif" alt="Short recording of the credit risk app" loading="lazy"></a><figcaption>Short recording of the credit risk app. Select it to see it full size.</figcaption></figure></div></div></section>
+<nav class="pager wrap" aria-label="Other projects"><a href="olist-power-bi.html">← E-commerce orders report</a><a href="phonepe-payments.html">PhonePe digital payments →</a></nav>
+</main>
+<footer><div class="wrap"><div><h2>Let's talk</h2><p>I am looking for a data analyst internship.</p></div>
+<ul><li><a href="mailto:ghosalswastika2040@gmail.com">Email</a></li><li><a href="https://www.linkedin.com/in/swastika-ghosal-731051298">LinkedIn</a></li><li><a href="https://github.com/SwastikaGhosal2040">GitHub</a></li><li><a href="https://www.kaggle.com/swastikaghosal">Kaggle</a></li></ul></div></footer>
+</body>
+</html>

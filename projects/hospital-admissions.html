@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>US hospital admissions | Swastika Ghosal</title>
+<meta name="description" content="No condition costs more than another. Hidden duplicates nearly suggested one did.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400..800&display=swap">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap"><a class="brand" href="../index.html">Swastika Ghosal</a><nav aria-label="Main"><a href="../index.html#dashboard">Dashboard</a><a href="../index.html#projects">Projects</a><a href="../index.html#method">Method</a><a href="../index.html#about">About</a></nav></div></header>
+<main id="main">
+<section class="hero small"><div class="wrap"><div><p><a class="back" href="../index.html#projects">← All projects</a></p><h1>US hospital admissions</h1><p class="lead">Does any condition, insurer or admission type cost more?</p></div><p class="big"><b>4,966</b>hidden duplicates removed</p></div></section>
+<section><div class="wrap detail"><div><h2>What I found</h2><ol class="found"><li><strong>The groups are nearly identical.</strong> Average bills differ by 2.2% between the highest and lowest condition (p = 0.15).</li><li><strong>Duplicates create a false result.</strong> With 4,966 near copies left in, the same test gives p = 0.047 and looks significant.</li><li><strong>The copies were easy to miss.</strong> They matched on patient, doctor, room, dates and bill, and differed only in age.</li><li><strong>They also inflate billing.</strong> Leaving them in would overstate it by $126 million.</li></ol><h2>What I would do</h2><p>Make no pricing or insurer decision from this data. Fix how duplicates are caught at entry, then add real cost and diagnosis codes.</p><h2>What the data cannot show</h2><p>The data is randomly generated. The useful lesson is in the checking, not in the hospital figures.</p></div>
+<aside><dl><dt>Written for</dt><dd>Hospital finance and operations</dd><dt>Data</dt><dd>55,500 admissions, 2019 to 2024. Synthetic data from Kaggle</dd><dt>Tools</dt><dd>Excel, Python</dd></dl><a class="btn primary" href="https://github.com/SwastikaGhosal2040/US_Healthcare/blob/main/US_Healthcare_Analysis.ipynb">Read the notebook</a><a class="btn" href="https://github.com/SwastikaGhosal2040/US_Healthcare/blob/main/deliverables/LIMITATIONS.md">Limits of the data</a><a class="btn" href="https://github.com/SwastikaGhosal2040/US_Healthcare">Code and data</a></aside></div></section>
+<section class="tint"><div class="wrap"><h2>The evidence</h2><div class="evidence"><div class="chart"><p>Average bill by condition</p><dl><div class="row hi"><dt>Obesity, highest</dt><dd><i style="width:100.0%"></i><b>$25.8k</b></dd></div><div class="row"><dt>Cancer, lowest</dt><dd><i style="width:98.1%"></i><b>$25.3k</b></dd></div></dl></div><figure><a href="https://raw.githubusercontent.com/SwastikaGhosal2040/US_Healthcare/HEAD/deliverables/Dashboard.png"><img src="https://raw.githubusercontent.com/SwastikaGhosal2040/US_Healthcare/HEAD/deliverables/Dashboard.png" alt="Hospital admissions dashboard in Excel" loading="lazy"></a><figcaption>Hospital admissions dashboard in Excel. Select it to see it full size.</figcaption></figure></div></div></section>
+<nav class="pager wrap" aria-label="Other projects"><a href="india-inflation.html">← India CPI inflation</a><a href="loan-defaults.html">Loan default analysis →</a></nav>
+</main>
+<footer><div class="wrap"><div><h2>Let's talk</h2><p>I am looking for a data analyst internship.</p></div>
+<ul><li><a href="mailto:ghosalswastika2040@gmail.com">Email</a></li><li><a href="https://www.linkedin.com/in/swastika-ghosal-731051298">LinkedIn</a></li><li><a href="https://github.com/SwastikaGhosal2040">GitHub</a></li><li><a href="https://www.kaggle.com/swastikaghosal">Kaggle</a></li></ul></div></footer>
+</body>
+</html>
